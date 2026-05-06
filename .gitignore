@@ -1,0 +1,14 @@
+# Sensitive data — real bank transaction files
+transactions/
+
+# .NET build artifacts
+backend/**/bin/
+backend/**/obj/
+*.user
+
+# Node / frontend
+node_modules/
+dist/
+
+# macOS
+.DS_Store
