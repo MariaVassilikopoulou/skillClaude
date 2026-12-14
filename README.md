@@ -21,6 +21,17 @@ A well-written skill prompt should capture:
 If that's true, the resulting application should be **functionally identical** to the one built in the main project — same API shape, same parsing behavior, same UI, same classification logic.
 
 ---
+## Result
+
+I compared this rebuild with a Codex rebuild (skillCodex) and the original app (GHOSTBILLAPP), using 32 behaviour checks on 5 sample bank files.
+
+- Neither rebuild was identical to the original.
+- Codex matched more checks (18 of 32) than Claude Code (14 of 32).
+- Both reproduced the core recurring-charge detection, but API structure and some logic differed.
+- Limitations: small sample set, and the skills in the rebuild repos differ from the originals.
+
+Original app: https://github.com/MariaVassilikopoulou/GHOSTBILLAPP
+Codex rebuild: https://github.com/MariaVassilikopoulou/skillCodex
 
 ## Skills Tested
 
